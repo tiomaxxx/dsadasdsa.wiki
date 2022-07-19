@@ -1,1 +1,1 @@
-Welcome to the newrepo wiki!
+In der folgenden Wiki wird der Einparkassistent beschrieben.
