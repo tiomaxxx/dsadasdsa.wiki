@@ -6,6 +6,6 @@ Der folgende Plan wurde mit einem Arduino UNO erstellt, allerdings ist die Versc
 ![image](https://user-images.githubusercontent.com/109601726/179866930-b80aa20a-6ed1-45e2-9f84-9d98b301184a.png)
 
 # Liste der Komponenten:
-### 1. Microcontroller (Wemos D1 mini)
-### 2. 2x LED-Streifen je 15 LEDs (SK6812)
-### 3. Ultraschall-Sensor (HC-SR04)
+1. Microcontroller (Wemos D1 mini)
+2. 2x LED-Streifen je 15 LEDs (SK6812)
+3. Ultraschall-Sensor (HC-SR04)
