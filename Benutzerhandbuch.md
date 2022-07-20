@@ -6,4 +6,8 @@ Nachdem Anstellen mittels Button (Arduino IoT Cloud) leuchten alle LEDs ab einer
 # Voraussetzungen
 * WLAN
 * Die Arduino IoT Cloud ist eingerichtet
+* Das System ist zusammengesteckt
+
+
+
 
