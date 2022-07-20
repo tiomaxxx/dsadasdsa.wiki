@@ -1,2 +1,3 @@
 # Verwendete Software:
-[Arduino IoT Cloud] (https://cloud.arduino.cc/)
+* Die [Arduino IoT Cloud](https://cloud.arduino.cc/) wurde zum Testen und als Editor für den Code benutzt. Außerdem wurde damit eine Verbindung mit dem Heimnetzwerk ermöglicht. Nachdem die Verbindung hergestellt wurde, konnten ein An- und Ausschaltknopf, sowie eine Anzeige für die Entfernung erstellt werden. Diese wurden einer Variable zugewiesen und in den Code integriert, wodurch ein An- und Ausschalten des Parkassistenten und ein Ablesen der Entfernung ermöglicht wurde. Das ganze funktioniert auch mit der Handy-App. 
+* Der Schaltplan wurde mit [Tinkercad](https://www.tinkercad.com/dashboard) erstellt.
